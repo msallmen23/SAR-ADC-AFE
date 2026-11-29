@@ -1,0 +1,15 @@
+LTspice 26.0.2 for MacOS
+Circuit: Case5_U2_LoopGain_And_PM.net
+Start Time: [redacted]
+solver = Normal
+Maximum thread count: 10
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 0.223 seconds.
+
+Files loaded:
+Case5_U2_LoopGain_And_PM.net
+OPAx197.LIB
+

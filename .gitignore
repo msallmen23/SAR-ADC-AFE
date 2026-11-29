@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.raw
+*.db
+*.lib
+*.LIB
+*.olb
+*.OLB
+*.DSN
+*.OPJ
+/private/

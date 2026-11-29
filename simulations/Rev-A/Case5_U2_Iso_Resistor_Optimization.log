@@ -1,0 +1,33 @@
+LTspice 26.0.2 for MacOS
+Circuit: Case5_U2_Iso_Resistor_Optimization.net
+Start Time: [redacted]
+
+.step riso=0.001
+solver = Normal
+Maximum thread count: 10
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step riso=47
+Direct Newton iteration succeeded in finding operating point.
+
+.step riso=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step riso=220
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 1.028 seconds.
+
+Files loaded:
+Case5_U2_Iso_Resistor_Optimization.net
+OPAx197.LIB
+
+
+Measurement: fcross
+  step	mag(V(vbo)/V(vx))=1 
+     1	8404039.06863
+     2	8401760.03217
+     3	8401808.49051
+     4	8411672.21933

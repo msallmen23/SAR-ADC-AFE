@@ -1,0 +1,363 @@
+LTspice 26.0.2 for MacOS
+Circuit: Case6M_3_RevB_CombinedCorners.net
+Start Time: [redacted]
+Options:plotwinsize=0 numdgt=15
+
+.step tpre=6e-06 corner=0
+solver = Normal
+Maximum thread count: 10
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=8.5e-06 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=1.5e-05 corner=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=6e-06 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=8.5e-06 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=1.5e-05 corner=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=6e-06 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=8.5e-06 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=1.5e-05 corner=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=6e-06 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=8.5e-06 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=1.5e-05 corner=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=6e-06 corner=4
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=8.5e-06 corner=4
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=1.5e-05 corner=4
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=6e-06 corner=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=8.5e-06 corner=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=1.5e-05 corner=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=6e-06 corner=6
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=8.5e-06 corner=6
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=1.5e-05 corner=6
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=6e-06 corner=7
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=8.5e-06 corner=7
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=1.5e-05 corner=7
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=6e-06 corner=8
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=8.5e-06 corner=8
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=1.5e-05 corner=8
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=6e-06 corner=9
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=8.5e-06 corner=9
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=1.5e-05 corner=9
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=6e-06 corner=10
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=8.5e-06 corner=10
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=1.5e-05 corner=10
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=6e-06 corner=11
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=8.5e-06 corner=11
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=1.5e-05 corner=11
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=6e-06 corner=12
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=8.5e-06 corner=12
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=1.5e-05 corner=12
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=6e-06 corner=13
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=8.5e-06 corner=13
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=1.5e-05 corner=13
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=6e-06 corner=14
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=8.5e-06 corner=14
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=1.5e-05 corner=14
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=6e-06 corner=15
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=8.5e-06 corner=15
+Direct Newton iteration succeeded in finding operating point.
+
+.step tpre=1.5e-05 corner=15
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 24.063 seconds.
+
+Files loaded:
+Case6M_3_RevB_CombinedCorners.net
+OPAx189.LIB
+
+
+Measurement: vsample
+  step	V(v_adc) 	at
+     1	3.00033591781	6.9999e-06
+     2	2.99997660374	9.4999e-06
+     3	2.99984386157	1.59999e-05
+     4	3.00029589712	6.9999e-06
+     5	2.99993665564	9.4999e-06
+     6	2.99980380849	1.59999e-05
+     7	3.00037585108	6.9999e-06
+     8	3.00001661112	9.4999e-06
+     9	2.99988379356	1.59999e-05
+    10	3.00033586321	6.9999e-06
+    11	2.9999766094	9.4999e-06
+    12	2.99984383869	1.59999e-05
+    13	3.0003598646	6.9999e-06
+    14	3.00000065358	9.4999e-06
+    15	2.99986779301	1.59999e-05
+    16	3.00031983319	6.9999e-06
+    17	2.99996061791	9.4999e-06
+    18	2.99982781313	1.59999e-05
+    19	3.00039991436	6.9999e-06
+    20	3.00004061407	9.4999e-06
+    21	2.99990782783	1.59999e-05
+    22	3.00035983992	6.9999e-06
+    23	3.00000066385	9.4999e-06
+    24	2.99986779416	1.59999e-05
+    25	3.00034384359	6.9999e-06
+    26	2.9999846152	9.4999e-06
+    27	2.99985178181	1.59999e-05
+    28	3.00030378921	6.9999e-06
+    29	2.99994461145	9.4999e-06
+    30	2.99981179275	1.59999e-05
+    31	3.00038385275	6.9999e-06
+    32	3.00002460841	9.4999e-06
+    33	2.99989178774	1.59999e-05
+    34	3.00034383666	6.9999e-06
+    35	2.9999846735	9.4999e-06
+    36	2.99985186806	1.59999e-05
+    37	3.00036783521	6.9999e-06
+    38	3.00000863153	9.4999e-06
+    39	2.99987583063	1.59999e-05
+    40	3.0003278826	6.9999e-06
+    41	2.99996857911	9.4999e-06
+    42	2.99983580091	1.59999e-05
+    43	3.00040785689	6.9999e-06
+    44	3.00004862296	9.4999e-06
+    45	2.99991578846	1.59999e-05
+    46	3.00036783662	6.9999e-06
+    47	3.00000859541	9.4999e-06
+    48	2.9998758131	1.59999e-05
+
+Measurement: eadc_uv
+  step	abs(Vsample-3)*1e6
+     1	335.917806875
+     2	23.396258737
+     3	156.138426797
+     4	295.897115333
+     5	63.3443601483
+     6	196.191510514
+     7	375.851083893
+     8	16.6111160156
+     9	116.206443026
+    10	335.863209354
+    11	23.3905955147
+    12	156.161309318
+    13	359.864598452
+    14	0.65358181045
+    15	132.206992447
+    16	319.83319256
+    17	39.3820923947
+    18	172.186866185
+    19	399.914361364
+    20	40.6140741291
+    21	92.172168741
+    22	359.839917355
+    23	0.66384990971
+    24	132.205842342
+    25	343.843586783
+    26	15.3847995605
+    27	148.218191733
+    28	303.789209971
+    29	55.3885505594
+    30	188.207252988
+    31	383.852750921
+    32	24.6084097486
+    33	108.212262303
+    34	343.836663453
+    35	15.3265036795
+    36	148.131940831
+    37	367.835212804
+    38	8.63153479624
+    39	124.169368759
+    40	327.882603953
+    41	31.4208879044
+    42	164.199093279
+    43	407.856890209
+    44	48.6229643903
+    45	84.2115370991
+    46	367.836617913
+    47	8.59540900366
+    48	124.186897323
+
+Measurement: margin_pct
+  step	100*(1-Eadc_uV/(3.3e6/8192))
+     1	16.6109492751
+     2	94.1920560129
+     3	61.2398184146
+     4	26.5457827634
+     5	84.2752424747
+     6	51.2969438143
+     7	6.69781578022
+     8	95.8764162909
+     9	71.1526308706
+    10	16.624502696
+    11	94.193461865
+    12	61.2341380022
+    13	10.6663396812
+    14	99.8377532669
+    15	67.1806156933
+    16	20.6038329257
+    17	90.2236939122
+    18	57.2559149156
+    19	0.724289445696
+    20	89.9178637798
+    21	77.118957384
+    22	10.6724665767
+    23	99.8352042891
+    24	67.1809011981
+    25	14.6434344569
+    26	96.1808400606
+    27	63.2059567673
+    28	24.586630058
+    29	86.2502119339
+    30	53.2789752583
+    31	4.71146255919
+    32	93.8911487073
+    33	73.1371256732
+    34	14.645153121
+    35	96.1953115714
+    36	63.2273679005
+    37	8.68769505191
+    38	97.8572868772
+    39	69.1758948825
+    40	18.6056275278
+    41	92.2000026148
+    42	59.238819026
+    43	-1.24738316947
+    44	87.9297174459
+    45	79.0951238813
+    46	8.68734624426
+    47	97.8662548316
+    48	69.1715435493
+
+Measurement: eadc_signed_uv
+  step	(Vsample-3)*1e6
+     1	335.917806875
+     2	-23.396258737
+     3	-156.138426797
+     4	295.897115333
+     5	-63.3443601483
+     6	-196.191510514
+     7	375.851083893
+     8	16.6111160156
+     9	-116.206443026
+    10	335.863209354
+    11	-23.3905955147
+    12	-156.161309318
+    13	359.864598452
+    14	0.65358181045
+    15	-132.206992447
+    16	319.83319256
+    17	-39.3820923947
+    18	-172.186866185
+    19	399.914361364
+    20	40.6140741291
+    21	-92.172168741
+    22	359.839917355
+    23	0.66384990971
+    24	-132.205842342
+    25	343.843586783
+    26	-15.3847995605
+    27	-148.218191733
+    28	303.789209971
+    29	-55.3885505594
+    30	-188.207252988
+    31	383.852750921
+    32	24.6084097486
+    33	-108.212262303
+    34	343.836663453
+    35	-15.3265036795
+    36	-148.131940831
+    37	367.835212804
+    38	8.63153479624
+    39	-124.169368759
+    40	327.882603953
+    41	-31.4208879044
+    42	-164.199093279
+    43	407.856890209
+    44	48.6229643903
+    45	-84.2115370991
+    46	367.836617913
+    47	8.59540900366
+    48	-124.186897323
