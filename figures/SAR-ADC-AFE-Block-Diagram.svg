@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 206" width="1200" height="206" role="img" aria-labelledby="title desc">
+  <title id="title">Rev B signal path</title>
+  <desc id="desc">0–1 V sensor, 680 Ω and 150 pF input filter, OPAx189 gain of three, OPAx189 unity buffer, 47 Ω and 680 pF driver network, ADC switch and 20 pF sample capacitor.</desc>
+  <rect x="1" y="1" width="1198" height="204" rx="18" fill="#edf5f6" stroke="#c9dce0" stroke-width="2"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="24" y="40" font-size="23" font-weight="700" fill="#183344">Rev B signal path</text>
+    <rect x="24" y="65" width="166" height="115" rx="10" fill="#fff" stroke="#9bbbc3" stroke-width="2"/>
+    <text x="107" y="96" text-anchor="middle" font-size="19" font-weight="700" fill="#183344">Sensor</text>
+    <text x="107" y="127" text-anchor="middle" font-size="19" font-weight="700" fill="#07695f">0–1 V</text>
+    <text x="107" y="154" text-anchor="middle" font-size="15" fill="#385362">Input signal</text>
+    <path d="M196 122h19m-6-6 6 6-6 6" fill="none" stroke="#36777c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="221" y="65" width="166" height="115" rx="10" fill="#fff" stroke="#9bbbc3" stroke-width="2"/>
+    <text x="304" y="96" text-anchor="middle" font-size="19" font-weight="700" fill="#183344">RC filter</text>
+    <text x="304" y="127" text-anchor="middle" font-size="19" font-weight="700" fill="#07695f">680 Ω / 150 pF</text>
+    <text x="304" y="154" text-anchor="middle" font-size="15" fill="#385362">Input low-pass</text>
+    <path d="M393 122h19m-6-6 6 6-6 6" fill="none" stroke="#36777c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="418" y="65" width="166" height="115" rx="10" fill="#fff" stroke="#9bbbc3" stroke-width="2"/>
+    <text x="501" y="96" text-anchor="middle" font-size="19" font-weight="700" fill="#183344">Gain stage</text>
+    <text x="501" y="127" text-anchor="middle" font-size="19" font-weight="700" fill="#07695f">3 V/V</text>
+    <text x="501" y="154" text-anchor="middle" font-size="15" fill="#385362">OPAx189</text>
+    <path d="M590 122h19m-6-6 6 6-6 6" fill="none" stroke="#36777c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="615" y="65" width="166" height="115" rx="10" fill="#fff" stroke="#9bbbc3" stroke-width="2"/>
+    <text x="698" y="96" text-anchor="middle" font-size="19" font-weight="700" fill="#183344">Unity buffer</text>
+    <text x="698" y="127" text-anchor="middle" font-size="19" font-weight="700" fill="#07695f">1 V/V</text>
+    <text x="698" y="154" text-anchor="middle" font-size="15" fill="#385362">OPAx189</text>
+    <path d="M787 122h19m-6-6 6 6-6 6" fill="none" stroke="#36777c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="812" y="65" width="166" height="115" rx="10" fill="#fff" stroke="#9bbbc3" stroke-width="2"/>
+    <text x="895" y="96" text-anchor="middle" font-size="19" font-weight="700" fill="#183344">ADC driver RC</text>
+    <text x="895" y="127" text-anchor="middle" font-size="19" font-weight="700" fill="#07695f">47 Ω / 680 pF</text>
+    <text x="895" y="154" text-anchor="middle" font-size="15" fill="#385362">Isolation + reservoir</text>
+    <path d="M984 122h19m-6-6 6 6-6 6" fill="none" stroke="#36777c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="1009" y="65" width="166" height="115" rx="10" fill="#fff" stroke="#9bbbc3" stroke-width="2"/>
+    <text x="1092" y="96" text-anchor="middle" font-size="19" font-weight="700" fill="#183344">ADC sample</text>
+    <text x="1092" y="127" text-anchor="middle" font-size="19" font-weight="700" fill="#07695f">Switch / 20 pF</text>
+    <text x="1092" y="154" text-anchor="middle" font-size="15" fill="#385362">Sample-and-hold</text>
+  </g>
+</svg>
