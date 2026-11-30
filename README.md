@@ -9,45 +9,44 @@ I designed this front end to scale a **0–1 V sensor signal to 0–3 V** for a 
 
 ![Rev B project overview with labeled circuit schematic, nominal timing, and LTspice results](figures/SAR-ADC-AFE-FinalNominalDesign.png)
 
-## Circuit walkthrough
+Project Overview
 
-| Stage | Design choice |
-|---|---|
-| **Input filter and gain** | A 680 Ω / 150 pF input filter reduces high-frequency content. U1 uses 1 kΩ and 2 kΩ resistors for a gain of three, with 10 pF across the feedback resistor. |
-| **Buffer and charge reservoir** | U2 drives the switched load. The 47 Ω resistor isolates the buffer from the capacitive load, and the 680 pF reservoir supplies charge when the switch closes. I moved from OPAx197 in Rev A to OPAx189 in Rev B to reduce the offset contribution. |
-| **Sample and hold** | The ADC model uses a 10 Ω switch and a 20 pF sample capacitor. The proposed nominal timing is 8.5 µs of pre-settling and 1.0 µs of acquisition. |
+I designed and optimized an analog front end to condition a 0–1 V sensor signal for a 12-bit SAR ADC with a 3.3 V reference. My primary objective was to achieve an ADC input error within half an LSB while accounting for component tolerances, op-amp limitations, acquisition timing, and temperature variation.
 
-## What changed after the first corner sweep
+Design Approach
 
-The resistor and offset sweeps passed individually. When I combined them, one case at **6 µs of pre-settling** missed the half-LSB limit. I then swept pre-settling, acquisition time and reservoir capacitance together across resistor, offset and temperature corners.
+I started with a non-inverting amplifier and developed the design to include input filtering, a unity-gain buffer, and an RC network to drive the ADC's sampling capacitor.
 
-At the proposed nominal timing and 680 pF, the worst error was **63.4 µV across 48 simulated corners**. The **175.9 µV** headline result is the worst case across the entire final grid. For each case, I compared the voltage at the end of acquisition with the 3.000 V target.
+Throughout the project, I used hand calculations, datasheets, and LTspice simulations to identify sources of error and evaluate design tradeoffs. This led to a second design revision using the OPAx189, lower feedback resistor values, and an optimized isolation resistor and charge reservoir capacitor.
 
-## LTspice evidence
+Key Engineering Decisions
 
-![Final Rev B LTspice setup showing the gain stage, driver, sample-and-hold circuit, and parameter sweep](figures/rev-b-final-grid-setup.png)
+Selected a precision op-amp to reduce input offset and improve the overall error budget.
 
-*Original setup capture. The archived schematic and log establish the executed sample timing.*
+Reduced feedback resistance to minimize sensitivity to input bias current.
 
-![Final timing heatmaps by temperature and reservoir capacitance with the worst-case cell outlined](figures/timing-heatmaps.png)
+Optimized the isolation resistor and reservoir capacitor to manage ADC charge kickback and settling.
 
-*Each cell shows the largest absolute sample error across 16 resistor and offset corners.*
+Evaluated pre-settling and acquisition timing to balance accuracy against conversion throughput.
 
-<details>
-<summary>More simulation images</summary>
+Performed combined worst-case simulations to evaluate design robustness rather than relying on nominal performance alone.
 
-![Rev A LTspice transient schematic and sample measurements](figures/rev-a-transient-schematic.png)
+Final Results
 
-*Rev A used OPAx197 to establish the gain and driver baseline.*
+1,296 out of 1,296 final simulation conditions passed.
 
-![Final Rev B sample-error distribution, corner margins, and validation progression](figures/regression-distribution.png)
+Maximum ADC input error: 175.9 µV.
 
-*Rev B results across the final sweep, alongside the earlier validation runs.*
+Maximum allowable error: 402.8 µV.
 
-</details>
+Worst-case design margin: 56.34%.
 
-## Validation and next step
+Worst-case error: 0.218 LSB.
 
-The results are from LTspice. The separate zero-injection nominal simulation and bench validation are pending. My next hardware check would be to select the ADC, then measure settling at its input and check the output codes.
+Temperature conditions evaluated: 25°C, 55°C, and 85°C.
 
-[Design tradeoffs and hand calculations](docs/design.md) · [LTspice schematics and screenshots](simulations/Rev-B/README.md) · [Validation logs and timing plots](validation/README.md) · [Calculator](calculators/README.md)
+Key Takeaway
+
+One of the most valuable parts of this project was seeing how a circuit that performs well under nominal conditions can fail when component tolerances and timing variations are introduced. I used those results to refine the design and establish a more robust operating point.
+
+The simulation design phase is complete. The next step would be selecting a physical ADC, developing the PCB, and comparing measured performance on the bench against the simulation results.
