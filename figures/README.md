@@ -13,3 +13,33 @@
 | [Distribution and margins](regression-distribution.png) | Supplied log-derived plot. Corner 14 has the largest absolute error. The progression panel compares runs with different sweep domains. |
 
 Screenshot redactions cover personal identifiers. The plots summarize LTspice tables.
+
+## Rev A buffer loop gain and stability
+
+I used AC injection in the OPAx197 buffer feedback loop to check how the ADC switch state affected stability with a 100 Ω isolation resistor. The near-0 dB cursor gives the unity-gain crossover and the phase used to estimate phase margin. The cursor near −180° gives the gain used to estimate gain margin.
+
+| ADC switch | Unity-gain crossover | Phase margin | Gain margin |
+|---|---:|---:|---:|
+| Open | 8.90 MHz | 62.7° | 15.7 dB |
+| Closed | 8.40 MHz | 63.6° | 16.3 dB |
+
+Closing the switch lowered crossover by about 5.5% while phase margin stayed near 63°. These simulated margins apply to the Rev A OPAx197 buffer with 100 Ω isolation. The final Rev B design uses OPAx189 and 47 Ω.
+
+<details>
+<summary>Open-switch loop gain and phase-margin cursor</summary>
+
+![LTspice Bode plot and Rev A AC test schematic with the ADC switch open and the cursor near unity gain](rev-a-open-switch-loop-gain.png)
+
+</details>
+
+<details>
+<summary>Closed-switch phase and gain margins</summary>
+
+![LTspice Bode plot and Rev A AC test schematic with the ADC switch closed and cursors near unity gain and minus 180 degrees](rev-a-closed-switch-phase-margin.png)
+
+</details>
+
+## Component references
+
+- Rev A buffer — [TI OPAx197 datasheet](https://www.ti.com/lit/ds/symlink/opa197.pdf)
+- Rev B precision amplifier and buffer — [TI OPAx189 datasheet and product information](https://www.ti.com/product/OPA189)
