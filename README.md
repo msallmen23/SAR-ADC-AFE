@@ -14,7 +14,7 @@ I designed and optimized an analog front end to scale a **0–1 V sensor signal 
 | Remaining margin at the worst case | **56.34%** |
 | Temperatures simulated | 25 °C, 55 °C, 85 °C |
 
-[Design calculations](docs/design.md) · [Validation logs and sweep data](validation/README.md) · [LTspice figures](figures/README.md)
+[Design calculations](docs/design.md) · [Validation logs and sweep data](validation/README.md) · [LTspice figures](figures/README.md) · [Worst-case waveform](figures/README.md#rev-b-worst-case-sampling-waveform)
 
 ## Signal path
 

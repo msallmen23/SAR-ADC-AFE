@@ -14,6 +14,12 @@
 
 Screenshot redactions cover personal identifiers. The plots summarize LTspice tables.
 
+## Rev B worst-case sampling waveform
+
+![Worst-case ADC sample waveform showing switch closure and +175.9 µV error at the sample instant](rev-b-worst-case-sampling.svg)
+
+I extracted this trace from the archived LTspice waveform for final sweep step 1167. The left panel shows the ADC sampling capacitor charging after the switch closes. The right panel shows the signed error against the 3.000 V target. At 8.8999 µs the ADC node was 175.9 µV above target, within the ±402.8 µV limit. [Worst-case calculation](../docs/design.md#worst-case-from-the-final-log)
+
 ## Rev A buffer loop gain and stability
 
 I used AC injection in the OPAx197 buffer feedback loop to check how the ADC switch state affected stability with a 100 Ω isolation resistor. The near-0 dB cursor gives the unity-gain crossover and the phase used to estimate phase margin. The cursor near −180° gives the gain used to estimate gain margin.
