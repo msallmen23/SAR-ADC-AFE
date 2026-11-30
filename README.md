@@ -14,6 +14,8 @@ I designed and optimized an analog front end to scale a **0–1 V sensor signal 
 | Remaining margin at the worst case | **56.34%** |
 | Temperatures simulated | 25 °C, 55 °C, 85 °C |
 
+[Design calculations](docs/design.md) · [Validation logs and sweep data](validation/README.md) · [LTspice figures](figures/README.md)
+
 ## Signal path
 
 ![Rev B signal path from the 0–1 V sensor through the 680 Ω / 150 pF input filter, OPAx189 gain-of-three stage, unity buffer, and 47 Ω / 680 pF driver network to the ADC switch and 20 pF sampling capacitor](figures/SAR-ADC-AFE-Block-Diagram.svg)
