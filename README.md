@@ -7,7 +7,7 @@ I designed this front end to scale a **0–1 V sensor signal to 0–3 V** for a 
 
 [One-page project brief with schematic (PDF)](docs/SAR-ADC-AFE-Interview.pdf)
 
-![Rev B project overview with labeled circuit schematic, nominal timing, and LTspice results](figures/rev-b-project-overview.png)
+![Rev B project overview with labeled circuit schematic, nominal timing, and LTspice results](figures/SAR-ADC-AFE-FinalNominalDesign.png)
 
 ## Circuit walkthrough
 
